@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T03:56:43+00:00",
-  "tier": "monthly",
+  "generated_at": "2026-12-03T05:41:56+00:00",
+  "tier": "daily",
   "sources": {
     "bis_cbpol": {
       "status": "ok",
       "rows": 298063,
       "as_of": "2026-11-24",
-      "fetched_at": "2026-12-02T00:30:02+00:00",
-      "duration_s": 8.4,
+      "fetched_at": "2026-12-03T05:41:37+00:00",
+      "duration_s": 6.2,
       "tier": "daily"
     },
     "ust_curve": {
@@ -23,24 +23,24 @@
       "status": "ok",
       "rows": 164452,
       "as_of": "2026-11-30",
-      "fetched_at": "2026-12-02T00:30:32+00:00",
-      "duration_s": 15.1,
+      "fetched_at": "2026-12-03T05:41:54+00:00",
+      "duration_s": 3.0,
       "tier": "daily"
     },
     "ust_debt": {
       "status": "ok",
       "rows": 400,
-      "as_of": "2026-11-30",
-      "fetched_at": "2026-12-02T00:30:32+00:00",
-      "duration_s": 0.4,
+      "as_of": "2026-12-01",
+      "fetched_at": "2026-12-03T05:41:55+00:00",
+      "duration_s": 0.3,
       "tier": "daily"
     },
     "oecd_finmark": {
       "status": "ok",
       "rows": 449,
       "as_of": "2026-11-01",
-      "fetched_at": "2026-12-02T00:30:33+00:00",
-      "duration_s": 0.7,
+      "fetched_at": "2026-12-03T05:41:55+00:00",
+      "duration_s": 0.5,
       "tier": "daily"
     },
     "worldbank": {
